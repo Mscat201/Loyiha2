@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowUp Cosmetics</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #ff0195;
+        }
+
+        .text-pink {
+            color: #e91e63;
+        }
+
+        header a {
+            color: #e91e63;
+            font-weight: 500;
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            height: 700px;
+            object-fit: cover;
+            margin-top: -6px;
+        }
+
+        .product-card {
+            border: 1px solid #eee;
+            border-radius: 8px;
+            padding: 15px;
+            background: white;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-card img {
+            height: 350px;
+            object-fit: cover;
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .product-card h5 {
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+
+        .product-card p {
+            color: #666;
+        }
+
+        .btn-add {
+            background-color: #e91e63;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        h6 {
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .btn{
+            color: white;
+            background-color: #dd578a;
+        }
+        .btn:hover{
+            color: white;
+            background-color: #ac476d;
+        }
+        .btn-add{
+            background-color:rgb(236, 75, 164) ;
+        }
+        .btn-add:hover{
+                  background-color:rgb(179, 69, 120) ;
+        }
+        .bg-pink {
+    background-color: #e91e63;
+    color: white;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <header class="bg-light py-3 shadow-sm sticky-top">
+        <div class="container d-flex justify-content-between align-items-center">
+            <h1 class="fw-bold text-pink">GlowUp</h1>
+            <nav>
+                <a href="#products" class="mx-2 text-decoration-none">Mahsulotlar</a>
+                <a href="#about" class="mx-2 text-decoration-none">Biz haqimizda</a>
+                <a href="#cart" class="mx-2 text-decoration-none">Savat 🛒 <span id="cart-count">0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero text-white text-center py-5"
+        style="background: url('https://images.unsplash.com/photo-1589187155479-2c8b6f176dc0?auto=format&fit=crop&w=1400&q=80') center/cover;">
+        <div class="container" data-aos="fade-up">
+            <h2 class="display-4">Go'zallik siz bilan boshlanadi</h2>
+            <p class="lead">Eng yangi kosmetika mahsulotlari bilan o'zingizni yangilang</p>
+            <a href="#products" class="btn btn-light btn-lg ">Xarid qilish</a>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="./pexels-jhong-pascua-1062908-3018845.jpg" class=""></div>
+                    <div class="swiper-slide"><img src="./pexels-pixabay-354962.jpg" class=""></div>
+                    <div class="swiper-slide"><img src="./pexels-suzyhazelwood-1373748.jpg" class=""></div>
+                    <div class="swiper-slide"><img src="./pexels-bohlemedia-1884582.jpg" class=""></div>
+                    <div class="swiper-slide"><img src="./pexels-shiny-diamond-3762663.jpg" class=""></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-5 bg-light">
+        <div class="container">
+            <h3 class="mb-4 text-center">Mahsulotlar</h3>
+            <div class="row" id="product-list"></div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5">
+        <div class="container" data-aos="fade-up">
+            <h3 class="mb-3">Biz haqimizda</h3>
+            <p>Glow & Grace — bu o‘ziga ishongan, go‘zallikka mehr qo‘ygan qizlar uchun yaratilgan zamonaviy kosmetika
+                do‘koni. Biz sizga faqatgina mahsulot emas, balki go‘zallik, o‘zini qadrlash va ilhom bag‘ishlaymiz.
+
+                Mahsulotlarimiz orasida yuz, lab, ko‘z, soch va tana parvarishi uchun eng mashhur brendlar, trenddagi
+                yangiliklar va tabiiy mahsulotlar bor. Har bir kosmetika vositasi ehtiyotkorlik bilan tanlab olingan
+                bo‘lib, sizning go‘zalligingizni yanada ochib berishga yordam beradi.
+
+                Saytimiz orqali siz o‘zingiz yoqtirgan mahsulotlarni oson topishingiz, savatga qo‘shib, bir necha
+                bosishda buyurtma berishingiz mumkin. Shuningdek, saytimizdagi maxsus AOS animatsiyalar, Swiper
+                carousel, mahsulot kartochkalari orqali har bir mahsulotni yaqinroq ko‘rib chiqasiz.
+
+                💌 Har bir xaridor biz uchun alohida. Shuning uchun biz mahsulot yetkazib berishda tezlik va sifatga,
+                xizmatda esa samimiyat va ishonchga tayanamiz.
+            </p>
+            <h6>
+                📍 Manzil: Toshkent shahri, Yashnobod tumani, Shirin ko‘chasi 12-uy</h6>
+            <h6>
+                📞 Telefon: +998 93 123 45 67</h6>
+            <h6>📧 Email: hello@glowandgrace.uz</h6>
+            <h6>🌐 Veb-sayt: www.glowandgrace.uz</h6>
+
+        </div>
+    </section>
+
+    <section id="cart" class="py-5 bg-light">
+        <div class="container">
+            <h3 class="mb-4">Savat</h3>
+            <ul id="cart-items" class="list-group mb-3"></ul>
+            <p id="total-price" class="fw-bold">Umumiy: 0 so'm</p>
+            <button class="btn btn-success" onclick="checkout()">Buyurtma berish</button>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+              const products = [
+            {
+                id: 1,
+                name: "Mat Pomada",
+                price: 19000,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToKPMRJZ1Z3r-MMK0XAJKny3x_5z7Gro8vRQ&s"
+
+            },
+            {
+                id: 2,
+                name: "Tonal krem Maybelline",
+                price: 89000,
+                image: "data:image/jpeg;base64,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"
+            },
+            {
+                id: 3,
+                name: "Ko'z qalam Chanel",
+                price: 45000,
+                image: "https://images.uzum.uz/cvcgoiui4n36ls3vf7a0/t_product_540_high.jpg"
+            },
+            {
+                id: 4,
+                name: "Qosh geli",
+                price: 15000,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHFG0WYegiv-q8Rr_ulw2aBuWEd9VF7XfuGw&s"
+            },
+            {
+                id: 5,
+                name: "Qo'l va tovon uchun krem",
+                price: 50000,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScj56h4akZLqIxzW6S8E6AblQ0phlHHOO0sw&s"
+            },
+            {
+                id: 6,
+                name: "Yuz uchun krem Nivea",
+                price: 41990,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShrTPeuonl1zxgE5jV4uZB-40Y6OY70SYDBA&s"
+            },
+            {
+                id: 7,
+                name: "Tush Maybelline",
+                price: 99000,
+                image: "https://cdn.bloombeauty.uz/products/3519800ef68813c0399810febe1315ba.jpeg"
+            },
+            {
+                id: 8,
+                name: "Kushon GYNOSYS",
+                price: 450000,
+                image: "https://cdn.bloombeauty.uz/products/26091725975672.webp"
+            },
+
+
+            {
+                id: 9,
+                name: "Lak tirnoqlar jozibasi uchun",
+                price: 17000,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQegVhOTSDsPXT0A5qR8w_1A_bEZGzuJdKFPg&s"
+            },
+
+
+            {
+                id: 10,
+                name: "Xaylayter",
+                price: 34000,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI_S19XzpcEm2U5wui1T8m7Ca7TQAdd8UFVw&s"
+            },
+
+
+            {
+                id: 11,
+                name: "Blesk pomada",
+                price: 15000,
+                image: "https://cdn.bloombeauty.uz/products/72261746697728.webp"
+            },
+
+
+            {
+                id: 12,
+                name: "Detox yuz uchun qora nuqtalarga qarshi",
+                price: 20000,
+                image: "https://images.uzum.uz/cep5n9gv1htd23ak6if0/original.jpg"
+            },
+
+
+            {
+                id: 13,
+                name: "Yuz uchun maska",
+                price: 5000,
+                image: "https://images.uzum.uz/csf6m8tpq3ghb2qlbqkg/original.jpg"
+            },
+
+
+            {
+                id: 14,
+                name: "Yuz uchun mayin paxta donachalari",
+                price: 18000,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT_pQ--iZBkLfo-Uk6KLhGgmTk2cqJL11-hg&s"
+            },
+
+
+            {
+                id: 15,
+                name: "Garnier mitselyar suvi",
+                price: 35500,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxHULd6S3v_6SUPRiBTHy2MGheB50KFwVLoQ&s"
+            },
+
+
+            {
+                id: 16,
+                name: "Pudra",
+                price: 209990,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoBTYNQFPK4Z0XPlyU8hhZv6AVc521JK1wLw&s"
+            },
+            {
+                id: 17,
+                name: "Ten palitrasi",
+                price: 38990,
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUzs3ybUV8JYZ-6XPLLSNoJdbuNZ5Wbi5o_g&s"
+            },
+            {
+                id: 18,
+                name: "Bo'yanish shotkalari",
+                price: 20990,
+                image: "https://images.uzum.uz/cf79e50v1htd23albvtg/original.jpg"
+            }
+
+
+
+
+
+        ];
+        const list = document.getElementById("product-list");
+        const cartItems = document.getElementById("cart-items");
+        const totalPriceEl = document.getElementById("total-price");
+        const cartCount = document.getElementById("cart-count");
+        let cart = [];
+
+        function renderProducts() {
+            products.forEach((p) => {
+                const col = document.createElement("div");
+                col.className = "col-md-4 mb-4";
+
+                const card = document.createElement("div");
+                card.className = "product-card";
+
+                card.innerHTML = `
+          <img src="${p.image}" alt="${p.name}">
+          <h5>${p.name}</h5>
+          <p>${p.price.toLocaleString()} so'm</p>
+          <button class="btn-add" onclick="addToCart(${p.id})">Savatga qo'shish</button>
+          <button class="btn" onclick="aboutus(${p.id})">Batafsil</button>
+
+
+        `;
+
+                col.appendChild(card);
+                list.appendChild(col);
+            });
+        }
+
+        function addToCart(id) {
+            const product = products.find((p) => p.id === id);
+            cart.push(product);
+            updateCart();
+        }
+
+        function updateCart() {
+            cartItems.innerHTML = "";
+            let total = 0;
+            cart.forEach((item) => {
+                const li = document.createElement("li");
+                li.className = "list-group-item d-flex justify-content-between align-items-center";
+                li.innerHTML = `${item.name} <span>${item.price.toLocaleString()} so'm</span>`;
+                cartItems.appendChild(li);
+                total += item.price;
+            });
+            totalPriceEl.textContent = `Umumiy: ${total.toLocaleString()} so'm`;
+            cartCount.textContent = cart.length;
+        }
+
+        function checkout() {
+            if (cart.length === 0) return alert("Savat bo'sh!");
+            alert("Buyurtma qabul qilindi!");
+            cart = [];
+            updateCart();
+        }
+
+        AOS.init();
+        new Swiper(".mySwiper", {
+            slidesPerView: 1,
+            loop: true,
+            autoplay: { delay: 3000 },
+        });
+
+        renderProducts();
+    </script>
+    <!-- Modal -->
+<div class="modal fade" id="productModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-pink text-white">
+        <h5 class="modal-title" id="productModalLabel">Mahsulot haqida</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Yopish"></button>
+      </div>
+      <div class="modal-body">
+        <div id="modalContent" class="row align-items-center">
+          <!-- Dinamik ma’lumot shu yerga keladi -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>function aboutus(id) {
+    const product = products.find(p => p.id === id);
+    const modalContent = document.getElementById("modalContent");
+
+    modalContent.innerHTML = `
+        <div class="col-md-6">
+            <img src="${product.image}" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h4>${product.name}</h4>
+            <p><strong>Narxi:</strong> ${product.price.toLocaleString()} so'm</p>
+            <p>💄 Bu mahsulot sizning kundalik bo‘yanishingizni mukammal qiladi. <br> 🌸 Teriga zarar qilmaydi, yengil va chidamli formulaga ega.</p>
+            <button class="btn btn-add" onclick="addToCart(${product.id})" data-bs-dismiss="modal">Savatga qo‘shish</button>
+        </div>
+    `;
+
+    const modal = new bootstrap.Modal(document.getElementById('productModal'));
+    modal.show();
+}</script>
+
+
+    <script src="./db.js"></script>
+</body>
+
+</html>
